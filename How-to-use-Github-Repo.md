@@ -4,4 +4,4 @@
 
 *** Find documentation for users here: [GI.co | Documentations](https://github.com/GIdeve/GameInvestor/releases)
 
-*** Find change log here: [GI.co | Change log](https://github.com/GIdeve/GameInvestor/projects/1)
+*** Find change log here: [GI.co | ChangeLog Website](https://github.com/GIdeve/GameInvestor/projects/1)
