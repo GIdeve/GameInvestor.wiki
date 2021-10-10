@@ -4,4 +4,4 @@
 
 *** Find documentation for users here: 
 
-*** Find Change Log here: 
+*** Find change log here: 
