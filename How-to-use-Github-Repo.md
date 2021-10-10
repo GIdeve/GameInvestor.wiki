@@ -1,7 +1,7 @@
-# Welcome to the GameInvestor wiki! 
+# Welcome to the GameInvestor.co wiki! 
 
-*** Find FAQ and support here: https://github.com/GIdeve/GameInvestor/issues
+*** Find FAQ and support here: [GI.co | Support](https://github.com/GIdeve/GameInvestor/issues)
 
-*** Find documentation for users here: https://github.com/GIdeve/GameInvestor/releases
+*** Find documentation for users here: [GI.co | Documentations](https://github.com/GIdeve/GameInvestor/releases)
 
-*** Find change log here: https://github.com/GIdeve/GameInvestor/projects/1
+*** Find change log here: [GI.co | Change log](https://github.com/GIdeve/GameInvestor/projects/1)
